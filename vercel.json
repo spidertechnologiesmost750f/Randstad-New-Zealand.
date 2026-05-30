@@ -1,0 +1,31 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/categories", "destination": "/categories.html" },
+    { "source": "/apply", "destination": "/apply.html" },
+    { "source": "/documents", "destination": "/documents.html" },
+    { "source": "/review", "destination": "/review.html" },
+    { "source": "/success", "destination": "/success.html" },
+    { "source": "/faq", "destination": "/faq.html" }
+  ],
+  "headers": [
+    {
+      "source": "/script.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/style.css",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, must-revalidate" }
+      ]
+    }
+  ]
+}
